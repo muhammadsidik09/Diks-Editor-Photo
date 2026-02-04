@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: #00ff99;
+  text-align: center;
+}
+
+header {
+  padding: 12px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+input[type=file] {
+  margin: 10px;
+}
+
+canvas {
+  width: 95%;
+  margin: 10px auto;
+  background: #fff;
+  border-radius: 10px;
+}
+
+.sliders {
+  padding-bottom: 90px;
+}
+
+input[type=range] {
+  width: 80%;
+}
+
+.toolbar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #000;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  border-top: 1px solid #00ff99;
+}
+
+.toolbar button {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #00ff99;
+}

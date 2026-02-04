@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diks Photo Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Diks Photo Editor</header>
+
+<input type="file" id="upload" accept="image/*" capture="environment">
+
+<canvas id="canvas"></canvas>
+
+<div class="sliders">
+  <label>Brightness</label>
+  <input type="range" id="brightness" min="50" max="150" value="100">
+
+  <label>Contrast</label>
+  <input type="range" id="contrast" min="50" max="150" value="100">
+</div>
+
+<div class="toolbar">
+  <button onclick="setMode('crop')">✂️</button>
+  <button onclick="addText()">📝</button>
+  <button onclick="addSticker('😎')">😎</button>
+  <button onclick="addSticker('🔥')">🔥</button>
+  <button onclick="applyFilter('grayscale')">🎞️</button>
+  <button onclick="rotate()">🔄</button>
+  <button onclick="download()">⬇️</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
